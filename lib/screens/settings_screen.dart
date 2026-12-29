@@ -210,15 +210,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     subtitle: const Text('pbcquoc.github.io/voxlace'),
                     onTap: () => _open('https://pbcquoc.github.io/voxlace/'),
                   ),
-                  const Divider(height: 1),
-                  // Where to get the source and licence (GPL-3.0, required by the speech engine). Same text in every language.
-                  ListTile(
-                    key: const Key('settings_source'),
-                    leading: const Icon(Icons.code_rounded),
-                    title: const Text('GPL-3.0'),
-                    subtitle: const Text('github.com/pbcquoc/voxlace'),
-                    onTap: () => _open('https://github.com/pbcquoc/voxlace'),
-                  ),
                 ],
               ),
             ),

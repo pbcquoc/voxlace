@@ -1,7 +1,7 @@
 name: voxlace
 description: "Record, transcribe and search recordings on your iPhone. Vietnamese and English, offline."
 publish_to: 'none'
-version: 1.0.1+2
+version: 1.0.1+3
 
 environment:
   sdk: ^3.14.0
