@@ -1,0 +1,47 @@
+name: voxlace
+description: "Record, transcribe and search recordings on your iPhone. Vietnamese and English, offline."
+publish_to: 'none'
+version: 1.0.1+2
+
+environment:
+  sdk: ^3.14.0
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.12.0
+  in_app_purchase: ^3.3.1
+  shared_preferences: ^2.5.6
+  path_provider: ^2.1.6
+  share_plus: ^13.3.1
+  archive: ^4.0.7
+  scrollable_positioned_list: ^0.3.8
+  crypto: ^3.0.8
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  patrol: ^4.12.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/samples/
+    - assets/licenses/
+    - assets/l10n/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/icon.png
+  remove_alpha_ios: true
+  adaptive_icon_background: "#3B3FD8"
+  adaptive_icon_foreground: assets/icon/foreground.png
+  min_sdk_android: 24
+
+patrol:
+  app_name: Voxlace
+  ios:
+    bundle_id: com.voxlace.app

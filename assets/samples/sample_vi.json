@@ -1,0 +1,54 @@
+{
+"created": "2026-12-01T09:00:00",
+"durationMs": 78620,
+"markers": [
+{
+"ms": 41100,
+"label": ""
+}
+],
+"segments": [
+{
+"t0": 480,
+"t1": 8200,
+"text": "Mặt khác, băng và tuyết là hiện tượng bình thường ở nhiều nước và quanh năm giao thông gần như không bị gián đoạn.",
+"p": 1,
+"lang": "vi"
+},
+{
+"t0": 11040,
+"t1": 16079,
+"text": "Đây là cách rất quan trọng để phân biệt giữa động từ và tăng ngữ.",
+"p": 1,
+"lang": "vi"
+},
+{
+"t0": 18520,
+"t1": 40080,
+"text": "Công viên quốc gia lít Ve lake có khu rừng rậm gạo, chủ yếu là cây sồi, cây vân sam, cây linh sam và cùng với sự pha trộn thẫm thực vật của vùng",
+"p": 1,
+"lang": "vi"
+},
+{
+"t0": 41400,
+"t1": 52440,
+"text": "áp và địa trung hải. Số ROS B càng nhỏ, ngôi sao càng ít hoạt động liên quan tới nghịch đảo từ trường.",
+"p": 1,
+"lang": "vi"
+},
+{
+"t0": 56200,
+"t1": 63160,
+"text": "Chuyến đi thực tế là một phần quan trọng trong lớp học, giáo viên khá thường xuyên đưa học sinh tới những nơi mà việc đi xe buýt không phải là lựa chọn.",
+"p": 1,
+"lang": "vi"
+},
+{
+"t0": 65960,
+"t1": 77920,
+"text": "Theo quy tắc này, vị trí hữu hiệu nhất dành cho chủ thể chính là giao điểm của các đường phân chia hình ảnh thành ba phần theo chiều dọc và chiều ngang xem ví dụ.",
+"p": 1,
+"lang": "vi"
+}
+]
+}

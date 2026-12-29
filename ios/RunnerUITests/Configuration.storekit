@@ -1,0 +1,27 @@
+{
+  "identifier" : "B7C3D9E1",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "6800000001",
+      "localizations" : [
+        { "description" : "Unlimited transcription and full export", "displayName" : "Voxlace Pro", "locale" : "en_US" }
+      ],
+      "productID" : "voxlace_pro_lifetime",
+      "referenceName" : "Voxlace Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_askToBuyEnabled" : false,
+    "_billingIssuesEnabled" : false,
+    "_disableDialogs" : true,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 4, "minor" : 0 }
+}

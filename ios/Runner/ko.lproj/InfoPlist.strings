@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "Voxlace";
+"NSMicrophoneUsageDescription" = "Voxlace는 iPhone에서 텍스트로 변환하기 위해 오디오를 녹음합니다. 녹음은 기기에 보관됩니다.";
